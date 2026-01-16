@@ -6,6 +6,7 @@ import Message from './components/message'
 import { Greet } from './components/propspass'
 import { UserCard } from './components/userCard'
 import { ParentCard } from './components/parentCard'
+import { State } from './basicHooks/state'
 function App() {
   const name="rijan shrestha";
   return (
@@ -19,6 +20,7 @@ function App() {
         <UserCard name={"lional messi"} age={"22"}/>
         <ParentCard name={"parent1"} age={"45"} childName={"child1"}/>
         <ParentCard name={"parent2"} age={"50"} childName={"child2"}/>
+        <State/>
     </>
   )
 }
