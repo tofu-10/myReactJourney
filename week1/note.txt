@@ -1,0 +1,19 @@
+React says write UI as functions.   
+    It is a library to build UI using components.
+
+
+    5️⃣ Important mindset 🧠
+
+React is NOT:
+
+manipulating DOM manually
+
+calling querySelector
+
+adding event listeners by hand
+
+React IS:
+
+writing what UI should look like
+
+based on data
